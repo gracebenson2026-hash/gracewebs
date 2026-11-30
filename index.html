@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grace Web — Website Developer, Email Marketer &amp; Booking Setup Expert</title>
+  <meta name="description" content="Grace Web builds modern websites starting from £100, automated email marketing flows, and online booking setups. Book a £5 consultation via WhatsApp or Email." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Grace Web Home">
+        <img src="assets/logo.svg" alt="Grace Web Logo" width="200" height="42" />
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="services.html">Services &amp; Pricing</a></li>
+          <li><a href="work.html">Work &amp; Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/447533979613" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm">WhatsApp</a>
+        <a href="#service-builder" data-book-consult="true" class="btn btn-blue btn-sm">Book £5 Consult</a>
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section: Black Background + Text + Browser Video Frame -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges">
+            <span class="hero-pill"><span class="pulse-dot"></span> Website Design · Email Marketing · Booking Setup</span>
+          </div>
+          <h1>Websites, Email Systems &amp; Booking Funnels Built to <span class="text-blue">Grow Your Business</span></h1>
+          <p class="hero-subtitle">
+            I am Grace, founder of <strong>Grace Web</strong>. I design and build fast, clear websites starting from <strong>£100</strong>, set up automated email campaigns that nurture customers, and configure smooth online booking systems—so visitors turn into paying clients effortlessly.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#service-builder" class="btn btn-blue btn-lg">
+              Build Your Package (From £100) <span class="btn-arrow">→</span>
+            </a>
+            <a href="#service-builder" data-book-consult="true" class="btn btn-outline-dark btn-lg">
+              Book £5 Consultation
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="hero-stat">
+              <strong>From £100</strong>
+              <span>1-Page Starter Site</span>
+            </div>
+            <div class="hero-stat">
+              <strong>£5 Consult</strong>
+              <span>1-on-1 Strategy Call</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Auto Delivery</strong>
+              <span>WhatsApp &amp; Email</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Browser-Window Video Showcase -->
+        <div class="hero-browser-stage">
+          <div class="browser-video-shell">
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser-address-bar">
+                <span style="color:#3b82f6;">●</span>
+                <span id="browser-url-text">https://graceweb.co.uk/web-build</span>
+              </div>
+              <div class="browser-scene-tabs">
+                <button type="button" class="scene-tab-btn active" data-video-scene="0">Web</button>
+                <button type="button" class="scene-tab-btn" data-video-scene="1">Email</button>
+                <button type="button" class="scene-tab-btn" data-video-scene="2">Booking</button>
+              </div>
+            </div>
+
+            <div class="browser-viewport">
+              <canvas id="hero-video-canvas" class="hero-video-canvas" aria-label="Interactive showcase video of Grace Web websites, email flows, and booking setup"></canvas>
+              <video id="hero-video-el" class="hero-video-el" autoplay muted loop playsinline></video>
+            </div>
+
+            <div class="browser-video-controls">
+              <button type="button" id="hero-video-play" class="video-play-btn">Pause Video</button>
+              <div class="video-progress-track" aria-hidden="true">
+                <div id="hero-video-progress" class="video-progress-fill"></div>
+              </div>
+              <span id="hero-video-scene-label" class="video-scene-label">01 · Website Design (From £100)</span>
+            </div>
+          </div>
+
+          <div class="floating-browser-chip">
+            <span class="floating-chip-icon">✓</span>
+            <div>
+              <div style="font-size:0.78rem;color:#0b0f19;">Ready to Launch</div>
+              <div style="font-size:0.72rem;color:#475569;">Live Preview · Hover to Inspect</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- White Contrast Section: Service Picker + Live Total + £5 Paid Consultation Form -->
+    <section id="service-builder" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparent Pricing &amp; Instant Booking</span>
+          <h2>Pick Your Services &amp; See Your Exact Total</h2>
+          <p class="section-lead-light">
+            1-page websites start from <strong>£100</strong>. Select one or more services below, optionally add a <strong>£5 paid 1-on-1 consultation</strong>, and submit your request directly to my WhatsApp or email.
+          </p>
+        </div>
+
+        <div class="builder-layout">
+          <!-- Left: Interactive Service Selection + Inline Total -->
+          <div>
+            <div class="preset-bar" aria-label="Quick Service Presets">
+              <span style="font-size:0.8rem;font-weight:700;color:#475569;margin-right:0.25rem;">Quick Presets:</span>
+              <button type="button" class="preset-btn" data-preset="starter">1-Page Starter (£100)</button>
+              <button type="button" class="preset-btn" data-preset="growth">Web + Email + Booking + Consult (£260)</button>
+              <button type="button" class="preset-btn" data-preset="consult-only">Consultation Only (£5)</button>
+            </div>
+
+            <div class="service-options-grid">
+              <div class="service-pick-card" data-service-id="starter-site" role="button" tabindex="0" aria-pressed="true">
+                <div>
+                  <div class="service-pick-top">
+                    <h3 class="service-pick-title">1-Page Starter Website</h3>
+                    <span class="service-pick-price">£100</span>
+                  </div>
+                  <p class="service-pick-desc">Modern, mobile-friendly 1-page website with clean design, contact form &amp; fast launch.</p>
+                </div>
+                <div class="service-pick-check">
+                  <span class="service-status-label">Selected</span>
+                  <span class="check-pill">✓</span>
+                </div>
+              </div>
+
+              <div class="service-pick-card" data-service-id="extra-pages" role="button" tabindex="0" aria-pressed="false">
+                <div>
+                  <div class="service-pick-top">
+                    <h3 class="service-pick-title">3-Page Website Expansion</h3>
+                    <span class="service-pick-price">£120</span>
+                  </div>
+                  <p class="service-pick-desc">Upgrade to a full 3-page business website (Home, Services &amp; Work) with navigation.</p>
+                </div>
+                <div class="service-pick-check">
+                  <span class="service-status-label">Click to add</span>
+                  <span class="check-pill">+</span>
+                </div>
+              </div>
+
+              <div class="service-pick-card" data-service-id="email-marketing" role="button" tabindex="0" aria-pressed="false">
+                <div>
+                  <div class="service-pick-top">
+                    <h3 class="service-pick-title">Email Marketing &amp; Flows</h3>
+                    <span class="service-pick-price">£75</span>
+                  </div>
+                  <p class="service-pick-desc">Automated welcome &amp; follow-up email sequences, branded templates &amp; list setup.</p>
+                </div>
+                <div class="service-pick-check">
+                  <span class="service-status-label">Click to add</span>
+                  <span class="check-pill">+</span>
+                </div>
+              </div>
+
+              <div class="service-pick-card" data-service-id="booking-setup" role="button" tabindex="0" aria-pressed="false">
+                <div>
+                  <div class="service-pick-top">
+                    <h3 class="service-pick-title">Booking System Setup</h3>
+                    <span class="service-pick-price">£80</span>
+                  </div>
+                  <p class="service-pick-desc">Calendar sync, paid appointment checkout, automatic WhatsApp &amp; email reminders.</p>
+                </div>
+                <div class="service-pick-check">
+                  <span class="service-status-label">Click to add</span>
+                  <span class="check-pill">+</span>
+                </div>
+              </div>
+
+              <div class="service-pick-card" data-service-id="brand-logo" role="button" tabindex="0" aria-pressed="false">
+                <div>
+                  <div class="service-pick-top">
+                    <h3 class="service-pick-title">Custom Brand Logo &amp; Kit</h3>
+                    <span class="service-pick-price">£45</span>
+                  </div>
+                  <p class="service-pick-desc">Original vector SVG logo, browser favicon, colour palette &amp; typography pairing.</p>
+                </div>
+                <div class="service-pick-check">
+                  <span class="service-status-label">Click to add</span>
+                  <span class="check-pill">+</span>
+                </div>
+              </div>
+
+              <div class="service-pick-card" data-service-id="seo-speed" role="button" tabindex="0" aria-pressed="false">
+                <div>
+                  <div class="service-pick-top">
+                    <h3 class="service-pick-title">SEO, Speed &amp; Analytics</h3>
+                    <span class="service-pick-price">£40</span>
+                  </div>
+                  <p class="service-pick-desc">Search engine setup, Google Analytics tracking &amp; performance optimization.</p>
+                </div>
+                <div class="service-pick-check">
+                  <span class="service-status-label">Click to add</span>
+                  <span class="check-pill">+</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paid £5 Consultation Toggle inside Service Section -->
+            <div id="consultation-toggle-card" class="consultation-toggle-card selected" role="button" tabindex="0" aria-pressed="true">
+              <div>
+                <span class="consultation-badge">Paid Strategy Consultation</span>
+                <h3 style="margin-bottom:0.2rem;color:#ffffff;">Book a 1-on-1 Paid Consultation</h3>
+                <p style="margin:0;font-size:0.84rem;color:#cbd5e1;">
+                  Get tailored advice on your website, email funnel, or booking flow before or during your build. (<span id="consultation-status-text">Included (+£5)</span>)
+                </p>
+              </div>
+              <span class="consultation-price-tag">£5</span>
+            </div>
+
+            <!-- Live Total Display on the Service Selection Section -->
+            <div class="inline-total-banner" aria-live="polite">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#475569;">
+                  Total Amount You Will Pay
+                </div>
+                <div id="inline-selected-count" style="font-size:0.88rem;color:#0b0f19;font-weight:600;">
+                  1 service + £5 Consultation
+                </div>
+              </div>
+              <div id="inline-total-amount" class="inline-total-amount">£105</div>
+            </div>
+          </div>
+
+          <!-- Right: Consultation & Order Submission Form -->
+          <aside class="booking-panel">
+            <h3 style="color:#ffffff;margin-bottom:0.3rem;">Complete Your Booking / Quote</h3>
+            <p style="font-size:0.85rem;color:#94a3b8;margin-bottom:1rem;">
+              Enter your email, phone number, and confirm your selected services to send automatically via WhatsApp or Email.
+            </p>
+
+            <div class="summary-box">
+              <ul id="summary-items-list" class="summary-items"></ul>
+              <div class="summary-divider"></div>
+              <div class="summary-total-row">
+                <span>Total Amount</span>
+                <strong id="summary-total-amount">£105</strong>
+              </div>
+            </div>
+
+            <form id="grace-booking-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="booking-name">Your Full Name</label>
+                <input id="booking-name" type="text" class="form-control" placeholder="e.g. Sarah Johnson" required />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="form-label" for="booking-email">Email Address *</label>
+                  <input id="booking-email" type="email" class="form-control" placeholder="you@example.com" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-phone">Phone / WhatsApp *</label>
+                  <input id="booking-phone" type="tel" class="form-control" placeholder="+44 7..." required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="booking-services-input">Service(s) Wanted *</label>
+                <input id="booking-services-input" type="text" class="form-control" placeholder="Pick services on the left or type here" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="booking-time">Preferred Consultation Time (For £5 Consult)</label>
+                <input id="booking-time" type="text" class="form-control" placeholder="e.g. Tomorrow 2:00 PM UK time" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="booking-notes">Project Details (Optional)</label>
+                <textarea id="booking-notes" rows="2" class="form-control" placeholder="Tell Grace Web about your business or goals..."></textarea>
+              </div>
+
+              <div class="submit-actions">
+                <button id="submit-both-btn" type="submit" class="btn btn-blue btn-lg" style="width:100%;">
+                  Submit to Email &amp; WhatsApp <span class="btn-arrow">→</span>
+                </button>
+                <div class="submit-split">
+                  <button id="submit-whatsapp-btn" type="button" class="btn btn-outline-dark btn-sm">
+                    Send via WhatsApp
+                  </button>
+                  <button id="submit-email-btn" type="button" class="btn btn-white btn-sm">
+                    Send via Email
+                  </button>
+                </div>
+              </div>
+
+              <div id="booking-feedback" class="form-feedback" role="status"></div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Black Section: Featured Portfolio Samples -->
+    <section class="section section-black">
+      <div class="container">
+        <div class="section-header" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;max-width:100%;">
+          <div>
+            <span class="eyebrow">Samples of My Work</span>
+            <h2>Recent Websites, Email Flows &amp; Booking Setups</h2>
+            <p class="section-lead-dark" style="margin-bottom:0;">
+              Click any sample to view deliverables, metrics, and request a similar setup for your brand.
+            </p>
+          </div>
+          <a href="work.html" class="btn btn-outline-dark">View All 6 Samples <span class="btn-arrow">→</span></a>
+        </div>
+
+        <div class="grid-3">
+          <!-- Sample 1 -->
+          <article class="sample-card reveal">
+            <div class="sample-preview">
+              <span class="sample-tag">Web + Booking</span>
+              <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="250" fill="#0B101B"/>
+                <rect x="24" y="24" width="352" height="202" rx="12" fill="#111827" stroke="#2563EB" stroke-opacity="0.4"/>
+                <rect x="42" y="46" width="140" height="14" rx="4" fill="#FFFFFF"/>
+                <rect x="42" y="72" width="190" height="8" rx="4" fill="#64748B"/>
+                <rect x="42" y="96" width="110" height="32" rx="7" fill="#2563EB"/>
+                <rect x="42" y="148" width="150" height="58" rx="8" fill="#FFFFFF"/>
+                <rect x="204" y="148" width="150" height="58" rx="8" fill="#1E293B" stroke="#3B82F6"/>
+                <circle cx="315" cy="76" r="26" fill="#2563EB" fill-opacity="0.22" stroke="#3B82F6"/>
+                <path d="M305 76L312 83L326 69" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="sample-body">
+              <h3>Aurelia Aesthetics Clinic</h3>
+              <p>Dark-and-white clinic website integrated with online appointment deposits and instant WhatsApp reminders.</p>
+              <div class="sample-meta">
+                <span class="sample-metric">+68% Online Bookings</span>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-sample-open="aurelia">Inspect Sample</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 2 -->
+          <article class="sample-card reveal">
+            <div class="sample-preview">
+              <span class="sample-tag">Email Marketing</span>
+              <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="250" fill="#0A0F1A"/>
+                <rect x="34" y="34" width="332" height="182" rx="12" fill="#FFFFFF"/>
+                <rect x="52" y="52" width="296" height="44" rx="8" fill="#0B0F19"/>
+                <circle cx="76" cy="74" r="10" fill="#2563EB"/>
+                <rect x="96" y="69" width="120" height="10" rx="4" fill="#FFFFFF"/>
+                <rect x="52" y="112" width="190" height="12" rx="4" fill="#0B0F19"/>
+                <rect x="52" y="132" width="260" height="8" rx="4" fill="#94A3B8"/>
+                <rect x="52" y="148" width="230" height="8" rx="4" fill="#94A3B8"/>
+                <rect x="52" y="170" width="136" height="30" rx="7" fill="#2563EB"/>
+              </svg>
+            </div>
+            <div class="sample-body">
+              <h3>Velvet Roast Coffee UK</h3>
+              <p>5-part automated welcome sequence, abandoned cart recovery, and high-converting monthly launch emails.</p>
+              <div class="sample-meta">
+                <span class="sample-metric">52.4% Open Rate</span>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-sample-open="velvet">Inspect Sample</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 3 -->
+          <article class="sample-card reveal">
+            <div class="sample-preview">
+              <span class="sample-tag">Paid Consultation</span>
+              <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="250" fill="#0B0F19"/>
+                <rect x="28" y="30" width="165" height="190" rx="12" fill="#FFFFFF"/>
+                <rect x="44" y="50" width="96" height="12" rx="4" fill="#0B0F19"/>
+                <rect x="44" y="76" width="132" height="28" rx="6" fill="#2563EB"/>
+                <rect x="44" y="112" width="132" height="28" rx="6" fill="#E2E8F0"/>
+                <rect x="44" y="148" width="132" height="28" rx="6" fill="#E2E8F0"/>
+                <rect x="210" y="30" width="162" height="190" rx="12" fill="#131926" stroke="#3B82F6"/>
+                <rect x="228" y="52" width="100" height="10" rx="4" fill="#94A3B8"/>
+                <rect x="228" y="82" width="124" height="18" rx="4" fill="#60A5FA"/>
+                <rect x="228" y="160" width="124" height="36" rx="8" fill="#2563EB"/>
+              </svg>
+            </div>
+            <div class="sample-body">
+              <h3>Klara Studio Coaching</h3>
+              <p>1-page website paired with a paid consultation booking funnel, intake form, and calendar automation.</p>
+              <div class="sample-meta">
+                <span class="sample-metric">3.1x Paid Calls</span>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-sample-open="klara">Inspect Sample</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- White Section: Clear 3-Step Process -->
+    <section class="section section-white-soft">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Simple &amp; Reliable Process</span>
+          <h2>How Working With Grace Web Works</h2>
+          <p class="section-lead-light">
+            Clear pricing, direct communication on WhatsApp or Email, and rapid delivery without technical headaches.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card-light reveal">
+            <div class="icon-box">01</div>
+            <h3>Pick Services or Book £5 Consult</h3>
+            <p style="color:#475569;margin:0;">
+              Select your website, email marketing, or booking services (starting from £100) or book a £5 strategy consultation to plan the best setup.
+            </p>
+          </div>
+          <div class="card-light reveal">
+            <div class="icon-box">02</div>
+            <h3>Custom Design &amp; Technical Setup</h3>
+            <p style="color:#475569;margin:0;">
+              I build your responsive pages, craft your brand logo, wire your email sequences, and test every booking &amp; notification flow end-to-end.
+            </p>
+          </div>
+          <div class="card-light reveal">
+            <div class="icon-box">03</div>
+            <h3>Launch &amp; Direct Support</h3>
+            <p style="color:#475569;margin:0;">
+              Your website goes live fast with full handover, clear walkthroughs, and ongoing WhatsApp support at +447533979613.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sample Inspection Modal -->
+  <div id="sample-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sample-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span id="modal-sample-category" class="eyebrow" style="margin-bottom:0.45rem;">Case Study</span>
+          <h3 id="modal-sample-title" style="margin-bottom:0.2rem;">Sample Title</h3>
+          <div id="modal-sample-metric" style="color:#60a5fa;font-weight:700;font-size:0.88rem;"></div>
+        </div>
+        <button id="modal-close-btn" type="button" class="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <p id="modal-sample-summary" style="color:#cbd5e1;"></p>
+      <h4 style="color:#ffffff;margin-bottom:0.5rem;">What Was Delivered:</h4>
+      <ul id="modal-sample-deliverables" style="margin:0 0 1.25rem;padding-left:1.1rem;color:#cbd5e1;font-size:0.9rem;display:grid;gap:0.4rem;"></ul>
+      <div style="display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:flex-end;">
+        <button id="modal-order-similar" type="button" class="btn btn-blue">Request Similar Setup <span class="btn-arrow">→</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.svg" alt="Grace Web Logo" width="190" height="40" style="margin-bottom:0.85rem;" />
+          <p style="max-width:340px;font-size:0.88rem;">
+            Website developer &amp; designer, email marketer, and booking setup specialist helping businesses launch cleanly from £100.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Pages</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="work.html">Work Samples &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Direct Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:graceadex68@gmail.com">graceadex68@gmail.com</a></li>
+            <li><a href="https://wa.me/447533979613" target="_blank" rel="noopener">WhatsApp: +447533979613</a></li>
+            <li><a href="#service-builder" data-book-consult="true">Book £5 Consultation</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Grace Web. All rights reserved.</span>
+        <span>Websites from £100 · Paid Consultations £5</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Link -->
+  <a href="https://wa.me/447533979613" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="Chat with Grace Web on WhatsApp">
+    <span>💬</span> WhatsApp Grace Web
+  </a>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
